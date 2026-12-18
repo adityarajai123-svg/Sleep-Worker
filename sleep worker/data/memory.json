@@ -1,0 +1,22 @@
+{
+  "selected_name": "Anaconda PowerShell Prompt",
+  "selected_target": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "recent_apps": [
+    {
+      "name": "Anaconda PowerShell Prompt",
+      "target": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+    },
+    {
+      "name": "comet",
+      "target": "C:\\Users\\adity\\AppData\\Local\\Perplexity\\Comet\\Application\\comet.exe"
+    }
+  ],
+  "auto_arm": true,
+  "auto_start_windows": true,
+  "battery_threshold": 20,
+  "require_on_battery": true,
+  "lock_on_sleep": true,
+  "sleep_when_task_finishes": true,
+  "dry_run": false,
+  "mini_mode": false
+}

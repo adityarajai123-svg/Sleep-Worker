@@ -1,0 +1,113 @@
+2026-12-17 18:27:34 | Win32 lid-switch and power watcher active.
+2026-12-17 18:28:03 | Win32 lid-switch and power watcher active.
+2026-12-17 18:29:06 | Win32 lid-switch and power watcher active.
+2026-12-17 18:35:29 | Armed for all running apps.
+2026-12-17 18:35:30 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 18:35:30 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 18:35:38 | Armed for all running apps.
+2026-12-17 18:35:38 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 18:35:38 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 18:35:43 | Entered Sleep Mode (MANUAL_BUTTON). Task keeps running; battery shutdown guard active at <=20%.
+2026-12-17 18:37:47 | Disarmed. Power settings restored.
+2026-12-17 18:37:48 | Armed for all running apps.
+2026-12-17 18:37:49 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 18:37:49 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 18:37:49 | Entered Sleep Mode (MANUAL_BUTTON). Task keeps running; battery shutdown guard active at <=20%.
+2026-12-17 18:38:19 | Laptop opened/woke (display_woke_manual_sleep). Exiting Sleep Worker.
+2026-12-17 18:38:19 | Sleep Worker exiting self (reason=display_woke_manual_sleep).
+2026-12-17 18:38:26 | Armed for all running apps.
+2026-12-17 18:38:27 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 18:38:27 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 18:38:29 | Disarmed. Power settings restored.
+2026-12-17 18:38:34 | Armed for all running apps.
+2026-12-17 18:38:34 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 18:38:34 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 18:38:39 | Laptop lid closed -> activating Sleep Mode.
+2026-12-17 18:38:39 | Entered Sleep Mode (LID_CLOSE). Task keeps running; battery shutdown guard active at <=20%.
+2026-12-17 18:40:01 | Laptop opened/woke (lid_opened). Exiting Sleep Worker.
+2026-12-17 18:40:01 | Sleep Worker exiting self (reason=lid_opened).
+2026-12-17 18:40:20 | Armed for all running apps.
+2026-12-17 18:40:20 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 18:40:20 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 18:40:24 | Disarmed. Power settings restored.
+2026-12-17 18:40:26 | Armed for all running apps.
+2026-12-17 18:40:26 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 18:40:26 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 18:46:28 | Armed for all running apps.
+2026-12-17 18:46:28 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 18:46:28 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 18:46:40 | Laptop lid closed -> activating Sleep Mode.
+2026-12-17 18:46:40 | Entered Sleep Mode (LID_CLOSE). Task keeps running; battery shutdown guard active at <=20%.
+2026-12-17 18:49:25 | Laptop opened/woke (lid_opened). Exiting Sleep Worker.
+2026-12-17 18:49:25 | Sleep Worker exiting self (reason=lid_opened).
+2026-12-17 19:15:43 | Armed for all running apps.
+2026-12-17 19:15:43 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:15:43 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 19:15:47 | Attached to running app 'comet' (PID 2264).
+2026-12-17 19:15:48 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:15:48 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 19:16:05 | Attached to running app 'comet' (PID 2264).
+2026-12-17 19:16:05 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:16:05 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 19:16:07 | Entered Sleep Mode (MANUAL_BUTTON). Task keeps running; battery shutdown guard active at <=20%.
+2026-12-17 19:16:14 | Laptop opened/woke (session_unlocked). Killing Sleep Worker itself — leaving task PID 2264 running!
+2026-12-17 19:16:14 | Sleep Worker exiting self (reason=session_unlocked).
+2026-12-17 19:16:18 | Attached to running app 'comet' (PID 2264).
+2026-12-17 19:16:18 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:16:18 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 19:16:22 | Attached to running app 'comet' (PID 2264).
+2026-12-17 19:16:23 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:16:23 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 19:16:27 | Laptop lid closed -> activating Sleep Mode.
+2026-12-17 19:16:27 | Entered Sleep Mode (LID_CLOSE). Task keeps running; battery shutdown guard active at <=20%.
+2026-12-17 19:17:17 | Laptop opened/woke (lid_opened). Killing Sleep Worker itself — leaving task PID 2264 running!
+2026-12-17 19:17:17 | Sleep Worker exiting self (reason=lid_opened).
+2026-12-17 19:20:48 | Attached to running app 'comet' (PID 2264).
+2026-12-17 19:20:48 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:20:48 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 19:27:27 | Attached to running app 'comet' (PID 2264).
+2026-12-17 19:27:27 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:27:27 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 19:32:43 | Attached to running app 'comet' (PID 2264).
+2026-12-17 19:32:43 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:32:43 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 19:35:22 | Attached to running app 'comet' (PID 2264).
+2026-12-17 19:35:23 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 19:35:23 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+[2026-12-17 19:45:38] [WIN32] Lid-switch and power broadcast listener registered.
+[2026-12-17 19:45:40] [INFO] Attached to running app 'comet' (PID 2264).
+[2026-12-17 19:45:40] [DRY RUN] Skipping system LIDACTION change; lid events still active.
+[2026-12-17 19:45:40] [INFO] Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+[2026-12-17 19:45:40] [HEARTBEAT] Process heartbeat received: status OK
+[2026-12-17 19:46:42] [WIN32] Lid-switch and power broadcast listener registered.
+[2026-12-17 19:46:43] [INFO] Attached to running app 'comet' (PID 2264).
+[2026-12-17 19:46:43] [DRY RUN] Skipping system LIDACTION change; lid events still active.
+[2026-12-17 19:46:43] [INFO] Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+[2026-12-17 19:47:25] [WIN32] Lid-switch and power broadcast listener registered.
+[2026-12-17 19:47:27] [INFO] Attached to running app 'comet' (PID 2264).
+[2026-12-17 19:47:27] [DRY RUN] Skipping system LIDACTION change; lid events still active.
+[2026-12-17 19:47:27] [INFO] Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+[2026-12-17 19:47:27] [HEARTBEAT] Process heartbeat received: status OK
+[2026-12-17 19:48:03] [WIN32] Lid-switch and power broadcast listener registered.
+[2026-12-17 19:48:03] [INFO] Attached to running app 'comet' (PID 2264).
+[2026-12-17 19:48:03] [DRY RUN] Skipping system LIDACTION change; lid events still active.
+[2026-12-17 19:48:03] [INFO] Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+[2026-12-17 19:55:07] [WIN32] Lid-switch and power broadcast listener registered.
+[2026-12-17 19:55:08] [INFO] Attached to running app 'comet' (PID 2264).
+[2026-12-17 19:55:08] [INFO] Lid-close action temporarily set to 'Do nothing' (original backed up).
+[2026-12-17 19:55:08] [INFO] Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+[2026-12-17 19:55:09] [HEARTBEAT] Process heartbeat received: status OK
+[2026-12-17 19:55:39] [HEARTBEAT] Process heartbeat received: status OK
+[2026-12-17 19:56:09] [HEARTBEAT] Process heartbeat received: status OK
+[2026-12-17 19:56:25] [INFO] Attached to running app 'Anaconda PowerShell Prompt' (PID 2116).
+[2026-12-17 19:56:25] [PROCESS] Detached watcher started for Anaconda PowerShell Prompt (PID 2116).
+2026-12-17 20:01:00 | Restored previous lid-close power setting.
+2026-12-17 20:05:23 | Attached to running app 'Anaconda PowerShell Prompt' (PID 21128).
+2026-12-17 20:05:24 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 20:05:24 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-17 20:13:01 | Ready for 'Anaconda PowerShell Prompt' (will auto-launch when you close the lid).
+2026-12-17 20:13:01 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-17 20:13:01 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
+2026-12-18 10:02:35 | Ready for 'Anaconda PowerShell Prompt' (will auto-launch when you close the lid).
+2026-12-18 10:02:37 | Lid-close action temporarily set to 'Do nothing' (original backed up).
+2026-12-18 10:02:37 | Armed! Close your laptop lid anytime to run in Sleep Mode (or click 'Enter Sleep Mode Now').
